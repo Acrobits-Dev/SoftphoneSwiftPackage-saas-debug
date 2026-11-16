@@ -14,11 +14,11 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Softphone",
-            url: "https://dist.acrobits.net/saas-swift-package/debug/Softphone.xcframework-26.0.4.zip",
-            checksum: "3a901cf1d709b0d62a86dee9e820c40c8e82ac47d2d3c170192b78ed1738a7eb"),
+            url: "https://dist.acrobits.net/saas-swift-package/debug/Softphone.xcframework-26.0.5.zip",
+            checksum: "50c0956451332c499279dcc0a717214ae9a61ca27ea569c12fcea53917a82dfc"),
         .binaryTarget(
             name: "Softphone_Swift",
-            url: "https://dist.acrobits.net/saas-swift-package/debug/Softphone_Swift.xcframework-26.0.4.zip",
-            checksum: "3dd474e0ac99cc3cdf57d8baa1eae92d2233d1da3b7a693e1947242351f83943"),
+            url: "https://dist.acrobits.net/saas-swift-package/debug/Softphone_Swift.xcframework-26.0.5.zip",
+            checksum: "c96678f483c0cdb1970b2382120884a2eecdecce37a5e3702faf960c61f8e86b"),
     ]
 )
